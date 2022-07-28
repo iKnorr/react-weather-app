@@ -1,19 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import SearchBar from './components/SearchBar';
 import ForecastList from './components/ForecastList';
-// import axios from 'axios';
 import api from './api';
 import dayImage from './images/day2.jpg';
 import nightImage from './images/night3.jpg';
 import { ImSpinner2 } from 'react-icons/im';
 import './App.css';
-import axios from 'axios';
-
-//openweathermap
-const APIkey = 'REMOVED_API_KEY';
-
-//weatherapi
-// const APIkey = 'REMOVED_API_KEY';
 
 const weekdays = [
   'Sunday',
